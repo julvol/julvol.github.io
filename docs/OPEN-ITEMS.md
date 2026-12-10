@@ -6,10 +6,10 @@ Each item has a fixed number that stays the same when other items are added or r
 
 ## Page
 
-- [ ] **#1 Favicon:** a small icon for the browser tab instead of the empty one (`<link rel="icon" href="data:," />`), e.g. a "j" in the accent red, as an inline SVG so the page stays a single file.
-- [ ] **#2 Project icons:** the icon of each project (the app icons of discgolfstats and rezepte) in front of its name in the list.
+- [x] **#1 Favicon:** the dreifachpunkt logo (yellow with three purple squares) as the icon in the browser tab and on the home screen (iOS).
+- [x] **#2 Project icons:** the app icon of each project in front of its name in the list, loaded from the project's own site so it stays up to date.
 - [ ] **#3 Link previews:** Open Graph tags (title, description, maybe an image), so a shared link to https://julvol.github.io/ shows a proper preview in messengers.
 
 ## Site
 
-- [ ] **#4 Custom 404 page:** a `404.html` in the style of the landing page, with a link back to it and to the projects. GitHub Pages shows it instead of its own error page for addresses on julvol.github.io that don't exist (still to check: whether it also covers wrong addresses below /discgolfstats/ and /rezepte/, or whether those need their own).
+- [x] **#4 Custom 404 page:** a `404.html` in the style of the landing page, with a link back to it and to the projects, for addresses on julvol.github.io that don't exist. Wrong addresses below /discgolfstats/ and /rezepte/ are not covered (GitHub's default page there).

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Seite nicht gefunden – julvol</title>
+    <meta name="robots" content="noindex" />
+    <meta name="color-scheme" content="light dark" />
+    <!-- GitHub Pages serves this page at any wrong address, so all links are absolute -->
+    <link rel="icon" href="/icons/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/icons/favicon-32.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <style>
+      /* light / dark following the system setting (as in index.html) */
+      :root {
+        --bg: #fff;
+        --fg: #262626;
+        --muted: #666;
+        --line: #d4d4d4;
+        --accent: #c0392b;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #262626;
+          --fg: #c9c9c9;
+          --muted: #929292;
+          --line: #474747;
+          --accent: #e0645c;
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        min-height: 100dvh;
+        display: flex;
+        flex-direction: column;
+        font-family:
+          system-ui,
+          -apple-system,
+          "Segoe UI",
+          Roboto,
+          sans-serif;
+        line-height: 1.45;
+        color: var(--fg);
+        background: var(--bg);
+      }
+
+      main {
+        flex: 1 0 auto;
+        width: min(36rem, 100% - 2.5rem);
+        margin: 0 auto;
+        padding: 4rem 0 2rem;
+      }
+
+      h1 {
+        margin: 0 0 1rem;
+        font-size: 2rem;
+        letter-spacing: 0.02em;
+      }
+
+      p {
+        margin: 0 0 1rem;
+        color: var(--muted);
+      }
+
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+
+      a:hover,
+      a:focus-visible {
+        text-decoration: underline;
+      }
+
+      .home {
+        font-weight: 600;
+        font-size: 1.15rem;
+      }
+
+      @media (max-width: 480px) {
+        main {
+          padding-top: 2.5rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Seite nicht gefunden</h1>
+      <p>Diese Adresse gibt es auf julvol.github.io nicht.</p>
+      <p><a class="home" href="/">← Zur Startseite</a></p>
+      <p>
+        Oder direkt zu <a href="/discgolfstats/">discgolfstats</a> oder
+        <a href="/rezepte/">Rezepte</a>.
+      </p>
+    </main>
+  </body>
+</html>
