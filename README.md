@@ -77,12 +77,10 @@ A failing test says which line or layout to fix, e.g. `Discgolfpark Herzogenrath
 
 ## Rezepte
 
-Not related to disc golf: https://julvol.github.io/rezepte/ shows a recipe collection, one recipe per screen, in the look of its LaTeX PDF and compact enough for a tablet in landscape format. The recipes are markdown files from which both the website and the PDF are made; see [rezepte/README.md](rezepte/README.md) for how to add a recipe.
+Not related to disc golf, and in its own repository so it is not part of a fork of this one: [julvol/rezepte](https://github.com/julvol/rezepte), shown at https://julvol.github.io/rezepte/.
 
 ## License
 
 The code in this repository is licensed under the [MIT License](LICENSE). It is based on the [Start Bootstrap Freelancer](https://startbootstrap.com/theme/freelancer) template and [Bootstrap](https://getbootstrap.com/), both also under the MIT License; their copyright notices are kept in the files that contain their code.
-
-The Latin Modern fonts in [rezepte/fonts](rezepte/fonts) are under the [GUST Font License](https://www.gust.org.pl/projects/e-foundry/licenses).
 
 **Not covered by this license:** the contents of [hole_lengths.csv](discgolfstats/course_data/hole_lengths.csv) and [isomorph_holes.csv](discgolfstats/course_data/isomorph_holes.csv). This data comes from [UDisc](https://udisc.com/), so no rights to it are granted here. If you fork this project, replace it with your own data. The match data in the Google Sheet is not part of this repository or the license either.
