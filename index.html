@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>julvol</title>
+    <meta name="description" content="Projekte von julvol: discgolfstats und Rezepte" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <style>
+      /* light / dark following the system setting */
+      :root {
+        --bg: #fff;
+        --fg: #262626;
+        --muted: #666;
+        --line: #d4d4d4;
+        --hover: #f4f4f4;
+        --accent: #c0392b;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #262626;
+          --fg: #c9c9c9;
+          --muted: #929292;
+          --line: #474747;
+          --hover: #2f2f2f;
+          --accent: #e0645c;
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        min-height: 100dvh;
+        display: flex;
+        flex-direction: column;
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        line-height: 1.45;
+        color: var(--fg);
+        background: var(--bg);
+      }
+
+      main,
+      footer {
+        width: min(36rem, 100% - 2.5rem);
+        margin: 0 auto;
+      }
+
+      main {
+        flex: 1 0 auto;
+        padding: 4rem 0 2rem;
+      }
+
+      h1 {
+        margin: 0 0 2rem;
+        font-size: 2rem;
+        letter-spacing: 0.02em;
+      }
+
+      ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        border-top: 1px solid var(--line);
+      }
+
+      li {
+        border-bottom: 1px solid var(--line);
+      }
+
+      li a {
+        display: block;
+        padding: 1rem 0.75rem;
+        color: inherit;
+        text-decoration: none;
+        border-radius: 4px;
+      }
+
+      li a:hover,
+      li a:focus-visible {
+        background: var(--hover);
+      }
+
+      .name {
+        font-weight: 600;
+        font-size: 1.15rem;
+      }
+
+      .name::after {
+        content: " →";
+        color: var(--accent);
+      }
+
+      .what {
+        display: block;
+        color: var(--muted);
+      }
+
+      footer {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 0.2em 1em;
+        padding: 0.6rem 0 1rem;
+        border-top: 1px solid var(--line);
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+
+      footer a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      footer a:hover {
+        text-decoration: underline;
+      }
+
+      /* arrow out of a square in front of the link (as in discgolfstats and rezepte) */
+      footer svg {
+        width: 0.8em;
+        height: 0.8em;
+        margin-right: 0.3em;
+        vertical-align: -0.02em;
+      }
+
+      @media (max-width: 480px) {
+        main {
+          padding-top: 2.5rem;
+        }
+        footer {
+          flex-direction: column;
+          align-items: center;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>julvol</h1>
+      <ul>
+        <li>
+          <a href="discgolfstats/">
+            <span class="name">discgolfstats</span>
+            <span class="what">Statistiken unserer Disc-Golf-Runden aus UDisc: Partien, Spieler, Kurse, Rekorde und das Wetter.</span>
+          </a>
+        </li>
+        <li>
+          <a href="rezepte/">
+            <span class="name">Rezepte</span>
+            <span class="what">Meine Rezeptsammlung, auch als PDF.</span>
+          </a>
+        </li>
+      </ul>
+    </main>
+    <footer>
+      <span>&copy; 2026 julvol</span>
+      <a href="https://github.com/julvol" target="_blank" rel="noopener"
+        ><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M14 3h7v7M21 3l-10 10M18 14v6a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6" /></svg
+        >GitHub</a
+      >
+    </footer>
+  </body>
+</html>
