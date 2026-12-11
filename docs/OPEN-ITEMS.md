@@ -8,7 +8,7 @@ Each item has a fixed number that stays the same when other items are added or r
 
 - [x] **#1 Favicon:** the dreifachpunkt logo (yellow with three purple squares) as the icon in the browser tab and on the home screen (iOS).
 - [x] **#2 Project icons:** the app icon of each project in front of its name in the list, loaded from the project's own site so it stays up to date.
-- [ ] **#3 Link previews:** Open Graph tags (title, description, maybe an image), so a shared link to https://julvol.github.io/ shows a proper preview in messengers.
+- [x] **#3 Link previews:** Open Graph tags (title, description, image), so a shared link to https://julvol.github.io/ shows a proper preview in messengers. The image (`icons/og-image.png`, 1200×630) shows the GitHub profile picture and the project icons; it is a static copy and has to be redrawn if they change.
 
 ## Site
 
